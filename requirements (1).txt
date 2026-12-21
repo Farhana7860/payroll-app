@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+groq
+pdfplumber
+pypdfium2
+pillow
